@@ -4,7 +4,7 @@
 
 \RequirePackage{xcolor}
 \RequirePackage{kvoptions} % Carga la biblioteca kvoptions
-\RequirePackage{titlesec} % necesario para titleformat
+\RequirePackage[explicit]{titlesec} % necesario para titleformat. [explicit] habilita usar #1
 
 % Define las opciones de paquete Width y TextColor
 \SetupKeyvalOptions{
@@ -39,7 +39,7 @@
 }% label
 {0ex}% sep
 {\textcolor{\ChapterFormatTwoRules@RuleColor}{\rule{\linewidth}{\ChapterFormatTwoRules@RuleTickness}}\\[0ex]
-\filleft\color{\ChapterFormatTwoRules@TitleColor}\vspace{-1ex}%
+\filleft\textcolor{\ChapterFormatTwoRules@TitleColor}{#1}\vspace{-1ex}%
 }%before code
 [\textcolor{\ChapterFormatTwoRules@RuleColor}{\rule{\linewidth}{\ChapterFormatTwoRules@RuleTickness}}\vspace{1ex}]%after code
 
@@ -54,7 +54,7 @@
 {0ex}% sep
 {%
 \textcolor{\ChapterFormatTwoRules@RuleColor}{\rule{\linewidth}{\ChapterFormatTwoRules@RuleTickness}}\\[0ex]
-\filleft\color{\ChapterFormatTwoRules@TitleColor}\vspace{-1ex}%
+\filleft\textcolor{\ChapterFormatTwoRules@TitleColor}{#1}\vspace{-1ex}%
 }%before code
 [\textcolor{\ChapterFormatTwoRules@RuleColor}{\rule{\linewidth}{\ChapterFormatTwoRules@RuleTickness}}\vspace{1ex}]%after code
 
