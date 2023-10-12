@@ -56,6 +56,13 @@ RuleColor=green
 
 \maketitle
 
+%-------------------------------------------------------------------------------
+%   TABLE OF CONTENTS
+%-------------------------------------------------------------------------------
+\clearpage
+\pagestyle{empty} % No headers %\pagestyle{fancy} % Print headers again
+\tableofcontents
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -126,10 +133,29 @@ RuleColor=green
 \end{lstlisting}
 
 %%
+In the next pages will be showed the results of the next code.
+\begin{lstlisting}[style=mystyle]
+\chapter{Title example of chapter with number}
+The \lipsum[1][1-4]
+\section{First title section}
+The \lipsum[1-2]
+\section{Second title section}
+The \lipsum[1-2]
+
+\chapter*{Title example of chapter without number}
+\addcontentsline{toc}{chapter}{Title example of chapter without number}
+The \lipsum[1][1-4]
+\section*{Third title section}
+\addcontentsline{toc}{section}{Third title section}
+The \lipsum[1-2]
+\section*{Fourth title section}
+\addcontentsline{toc}{section}{Fourth title section}
+The \lipsum[1-2]
+\end{lstlisting}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\chapter{Title example}\label{ch:usingex}
+\chapter{Title example of chapter with number}
 The \lipsum[1][1-4]
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{First title section}
@@ -138,5 +164,19 @@ The \lipsum[1-2]
 \section{Second title section}
 The \lipsum[1-2]
 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter*{Title example of chapter without number}
+\addcontentsline{toc}{chapter}{Title example of chapter without number}
+The \lipsum[1][1-4]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Third title section}
+\addcontentsline{toc}{section}{Third title section}
+The \lipsum[1-2]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Fourth title section}
+\addcontentsline{toc}{section}{Fourth title section}
+The \lipsum[1-2]
 
 \end{document}
