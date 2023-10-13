@@ -1,6 +1,6 @@
 # chapter-format-tworules package
 
-Creates a box environment
+Modifiy de chapter format
 
 ![Screenshot](screenshot.png)
 
