@@ -12,7 +12,7 @@
   columns=fullflexible,
   frame=none,%L,%none,%single
   numbers=none, 
-  backgroundcolor=\color{gray!10},
+  backgroundcolor=\color{gray!15},
   %numbers=left,
   %numberstyle=\tiny,
   keywordstyle=\color{green!50!black},
@@ -35,7 +35,8 @@
 RuleTickness=1.5pt,
 TitleColor=red,
 PreTitleColor=blue,
-RuleColor=green
+RuleColor=green,
+AfterSpace=0ex
 ]{chapter-format-tworules}
 \usepackage{lipsum}
 \usepackage{comment}
@@ -89,7 +90,9 @@ then, put the \texttt{chapter-format-tworules.sty} file in the directory.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Install and compile when we use a custom path}
 If we put the \texttt{chapter-format-tworules.sty} style file in the path \texttt{/path/of/styles}.
-Then, we need follow the next steps to compile the \texttt{maincode.tex} main tex file that use the \verb|\usepackage{chapter-format-tworules}| code.
+Then, we need follow the next steps to compile the \texttt{maincode.tex} 
+main tex file that use the\\
+\verb|\usepackage{chapter-format-tworules}| code.
 \begin{lstlisting}[style=mystyle]
 export TEXINPUTS=/path/of/styles:$TEXINPUTS
 pdflatex maincode
@@ -127,7 +130,8 @@ The next code generates a chapter format like the used in this document.
 RuleTickness=1.5pt,
 TitleColor=red,
 PreTitleColor=blue,
-RuleColor=green
+RuleColor=green,
+AfterSpace=0ex
 ]
 {chapter-format-tworules}
 \end{lstlisting}
